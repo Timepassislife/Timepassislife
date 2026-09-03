@@ -54,16 +54,6 @@
 
 <br>
 
-<!-- 🚀 Projects -->
-## 🚀 Projects made and would be uploaded soon
-
-| Status | 📂 Project | 🛠️ Tech Stack | ⚡ Description |
-| :---: | :--- | :--- | :--- |
-| ⏳ *Uploading* | **AI-Based Traffic Violation Detector** | `Python` `PyTorch` `OpenCV` | Neural network-powered vision system built to automatically catch signal jumpers and helmetless riders with 88-90% accuracy. |
-| ⏳ *Uploading* | **E-Commerce Sentiment Engine** | `Python` `NLTK` `Pandas` | End-to-end NLP pipeline analyzing 30K+ reviews to generate VADER polarity scores and map customer sentiment. |
-
-
-<br>
 
 <!-- 📫 Connect -->
 ## 📫 Let's Connect
